@@ -80,8 +80,10 @@ An MFD is rendered between 3 mempoints, these mempoints are points defined in th
 Driver: 
 ![](https://i.imgur.com/epGkLE7.png)
 In the above screenshot you can see some of the MFD square outlines that are defined in texture
+
 Gunner:
 ![](https://cdn.discordapp.com/attachments/609171474519162894/811629907670335518/unknown.png)
 Above you can see the turret direction indicator, which is not MFD defined but an animated texture
+
 Commander:
 ![](https://cdn.discordapp.com/attachments/609171474519162894/811631595588550676/unknown.png)
