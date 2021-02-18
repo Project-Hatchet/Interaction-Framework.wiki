@@ -24,7 +24,7 @@ An MFD is rendered between 3 mempoints, these mempoints are points defined in th
 
 ## MFD Example on vanilla vehicles
 
-`class cfgVehicles {
+```class cfgVehicles {
     class B_MBT_01_arty_base_F;
     class B_MBT_01_arty_F: B_MBT_01_arty_base_F { // I am overriding the vanilla blufor howitzer
         class MFD { // this is the wrapper for my MFD configurations
@@ -72,7 +72,7 @@ An MFD is rendered between 3 mempoints, these mempoints are points defined in th
             };
         }; // MFD
     }; // B_MBT_01_arty_base_F
-}; // cfgVehicles`
+}; // cfgVehicles```
 
 The above config results in the following MFDs:
 Driver: 
