@@ -75,7 +75,8 @@ An MFD is rendered between 3 mempoints, these mempoints are points defined in th
 }; // cfgVehicles
 ```
 
-The above config results in the following MFDs:
+**The above config results in the following MFDs:**
+
 Driver: 
 ![](https://i.imgur.com/epGkLE7.png)
 In the above screenshot you can see some of the MFD square outlines that are defined in texture
